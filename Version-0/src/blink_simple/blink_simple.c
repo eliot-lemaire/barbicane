@@ -1,3 +1,5 @@
+// Code i took from the pico examples, this was for personal education, not in the final project.
+
 
 #include "pico/stdlib.h"
 

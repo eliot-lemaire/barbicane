@@ -1,5 +1,22 @@
 Building a bare metal orbital mechanics simulator and hardware secure boot stack on the RP2350 in C with no libraries.
 
+Hardware List (Will change in the futur) :
+- Raspberry pi pico 2H
+- Debug Probe
+
+Software SBOM :
+
+| Role           | Program                  | Version                                                              |
+| -------------- | ------------------------ | -------------------------------------------------------------------- |
+| Cross-compiler | arm-none-eabi-gcc        | gcc version 16.2.0 (Arch Repository)                                 |
+| Cross-debugger | arm-none-eabi-gdb        | GNU gdb (GDB) 17.2                                                   |
+| CMake          | cmake                    | cmake version 4.4.5                                                  |
+| Build runner   | ninja                    | 1.13.2                                                               |
+| OpenOCD        | openocd (pi fork)        | Open On-Chip Debugger 0.12.0+dev-00004-gacff23ffd (2026-07-27-22:52) |
+| picotool       | picotool                 | picotool v2.3.1 (Linux, GNU-16.2.1, Release)                         |
+| git            | git                      | git version 2.56.1                                                   |
+| picoSDK        | PICO_SDK_VERSION_MAJOR 2 | 2.3.1                                                                |
+
 AI Policy
 
 This is a portfolio project, so I want to be as transparent about my journey as possible. This policy explains exactly how AI is and isn't used here.

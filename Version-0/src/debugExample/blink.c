@@ -1,3 +1,5 @@
+// This is an example i took and used ai to make a function to show optimisation. This is eductional code, not for final project.
+
 #include "pico/stdlib.h"
 
 #define LED_DELAY_MS 250
