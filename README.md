@@ -1,4 +1,4 @@
-Building a bare metal orbital mechanics simulator and hardware secure boot stack on the RP2350 in C with no libraries.
+Building a bare metal orbital mechanics simulator, planning hardware secure boot stack in the near futur on the RP2350 in C with minimal libraries.
 
 Hardware List (Will change in the futur) :
 - Raspberry pi pico 2H
@@ -16,6 +16,9 @@ Software SBOM :
 | picotool       | picotool                 | picotool v2.3.1 (Linux, GNU-16.2.1, Release)                         |
 | git            | git                      | git version 2.56.1                                                   |
 | picoSDK        | PICO_SDK_VERSION_MAJOR 2 | 2.3.1                                                                |
+
+For the Flash.sh scripts in the src/ folders, you need to replace the paths : explained in the Flash.sh files. `-r` for the release build or `-d` for debug build.
+Ex : `./Flash.sh -r` or `./Flash.sh -d`.
 
 AI Policy
 

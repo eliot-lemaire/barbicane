@@ -5,7 +5,7 @@
 #define LED_DELAY_MS 250
 
 int counter = 0; // Global var to test watchpoint.
-int armed = 0; // only blink led when this is let to a non zero value.
+int armed = 1; // only blink led when this is let to a non zero value.
 
 // Claude made func to show of the loop_count in debug
 static int compute_delay(int base, int loop) {
