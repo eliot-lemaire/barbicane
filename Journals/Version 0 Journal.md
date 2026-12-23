@@ -121,7 +121,7 @@ Important info in output after flashing:
 | probe line (VID is the usb vendor ID and serial is the serial number of the probe).             | Info : Using CMSIS-DAPv2 interface with VID:PID=0x2e8a:0x000c, serial=E665485457326B26                                                                                   |
 | transport line (DPIDR id that the debug probe sends back. Shows that it's connected to the chip) | Info : CMSIS-DAP: SWD supported<br>Info : CMSIS-DAP: Interface Initialised (SWD)                                                        Info : SWD DPIDR 0x4c013477 DPv3 |
 | target line                                                                                     | Info : RP2350 rev 2                                                                                                                                                      |
-| nb breakpoints & watchpoints - (16 breakpoints and 8 watchpoints in total).                     | Info : rp2350.cm0 target has 8 breakpoints, 4 watchpoints<br>Info : rp2350.cm1 target has 8 breakpoints, 4 watchpoints                                                   |
+| nb breakpoints & watchpoints - (8 breakpoints and 4 watchpoints per core).                     | Info : rp2350.cm0 target has 8 breakpoints, 4 watchpoints<br>Info : rp2350.cm1 target has 8 breakpoints, 4 watchpoints                                                   |
 | port gdb would use                                                                              | Info : Listening on port 3333 for gdb connections                                                                                                                        |
 
 ## 6 - Halting
@@ -321,7 +321,7 @@ Now we have 100
 
 I made the program so when a variable `armed` is == 0 the led will blink, but when it's a non-zero value it will. I changed the variable and it started flashing, so we will keep this in mind for the cybersecurity side.
 
-## Github cheatsheet
+## Git cheatsheet
 
 Your Files --add--> Staging area --commit--> Repo
 
