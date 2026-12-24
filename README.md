@@ -4,7 +4,9 @@ Hardware List (Will change in the futur) :
 - Raspberry pi pico 2H
 - Debug Probe
 
-Software SBOM :
+<img src="Images/setup.jpg" alt="Pico 2 and debug probe" width="500">
+
+SBOM :
 
 | Role           | Program                  | Version                                                              |
 | -------------- | ------------------------ | -------------------------------------------------------------------- |
@@ -16,6 +18,9 @@ Software SBOM :
 | picotool       | picotool                 | picotool v2.3.1 (Linux, GNU-16.2.1, Release)                         |
 | git            | git                      | git version 2.56.1                                                   |
 | picoSDK        | PICO_SDK_VERSION_MAJOR 2 | 2.3.1                                                                |
+| RP2350 chip    | RP2350 datasheet         | Release 9, build date 19/11/2026, build version f6dffdf503a8         |
+
+https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf
 
 Included with the example codes located in the /Example directory, there is a Flash.sh bash script to automatically build and flash the programs to the pico.
 We have `-r` for release build and `-d` for debug build flags depending on the usage case. For example:
