@@ -17,8 +17,9 @@ Software SBOM :
 | git            | git                      | git version 2.56.1                                                   |
 | picoSDK        | PICO_SDK_VERSION_MAJOR 2 | 2.3.1                                                                |
 
-For the Flash.sh scripts in the src/ and Examples/ sfolders, you need to replace the paths : explained in the Flash.sh files. `-r` for the release build or `-d` for debug build.
-Ex : `./Flash.sh -r` or `./Flash.sh -d`.
+Included with the example codes located in the /Example directory, there is a Flash.sh bash script to automatically build and flash the programs to the pico.
+We have `-r` for release build and `-d` for debug build flags depending on the usage case. For example:
+`./Flash.sh -r` or `./Flash.sh -d`.
 
 AI Policy
 
