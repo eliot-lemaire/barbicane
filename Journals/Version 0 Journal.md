@@ -256,7 +256,7 @@ $15 = (void (*)()) 0x1000021c <main+32>
 Size of the release .elf
 ```
    text	   data	    bss	    dec	    hex	filename
-  10028	      0	    780	  10808	   2a38	blink.elf
+  17660	      0	    780	  10808	   2a38	blink.elf
 ```
 
 Size of the debug .elf
@@ -265,9 +265,7 @@ Size of the debug .elf
   26296	      0	    776	  27072	   69c0	blink.elf
 ```
 
-It looks right: the debug file is bigger because we don't have any optimising.
-
-The debug build won't have any optimisation and will have debug info built in, so it's a bigger file, but we can move around the build as if it were the code we wrote. 
+The debug file is bigger because we keep the code as it is writen, the release build has a small amount of optimisation, so it's smaller.
 
 
 ## 9 - Watchpoints and set var
@@ -319,7 +317,19 @@ Now we have 100
 0x200008ec <counter>:	100
 ```
 
-I made the program so when a variable `armed` is == 0 the led will blink, but when it's a non-zero value it will. I changed the variable and it started flashing, so we will keep this in mind for the cybersecurity side.
+I tested `set var LED_DELAY_MS = <new value>`. It's defined before compiling, at preprocessing so it will fail.   
+```
+(gdb) set var LED_DELAY_MS = 1000
+❌️ No symbol "LED_DELAY_MS" in current context.
+```
+
+prinitng doesn't work as expected.
+```
+(gdb) print LED_DELAY_MS
+❌️ No symbol "LED_DELAY_MS" in current context.
+```
+
+I made the program so when a variable `armed` is == 0 the led will blink, but when it's a non-zero value, it will stop blinking. I changed the variable and it started flashing, so we will keep this in mind for the cybersecurity side.
 
 ## Git cheatsheet
 
@@ -339,7 +349,7 @@ Commands
 
 | Command                 | Info                                                                 |
 | ----------------------- | -------------------------------------------------------------------- |
-| `git init`              | Turns folder into repo with a hidden .git file                       |
+| `git init`              | Turns folder into repo with a hidden .git folder                     |
 | `git status / -u`       | Shows status of files in repo or full paths                          |
 | `git add <file>`        | Adds to staging area                                                 |
 | `git commit -m " ... "` | Commits staging area                                                 |

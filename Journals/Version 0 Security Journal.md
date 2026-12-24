@@ -29,4 +29,4 @@ A debug build shipped is a leak and helps attackers analyse your code. We need t
 Defenders use watchpoints to detect a value running past its boundaries, for example. Attackers can use `set var` to bypass defenses or read and replace values in memory. The program can't tell who changed a value (Attacker, radiation...). 
 
 ## 10 - Github
-Github remembers everything we commit even after we delete it. Git never checks the author; anyone can claim to be anyone.
+Git remembers everything we commit even after we delete it. Git never checks the author; anyone can claim to be anyone.
