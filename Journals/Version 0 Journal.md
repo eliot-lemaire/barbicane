@@ -95,8 +95,9 @@ OpenOCD : Takes the generic command and turns it into an SWD command made for ou
 
 Probe : Just wiggles the wires to command the debug unit over SWD. 
 
-Unit : A separate chip from the CPU, so it can command the CPU.
-So the debugger still works because the unit commands the CPU.
+Unit : A separate block from the CPU cores in the chip, so it can command the CPU.
+So the debugger still works even if the CPU cores have crashed, because it doesn't run the program and it has a different path to the cores and the memory.
+If the main chip's clock stops, the debug unit wont work either. 
 
 ## 5 - Flash
 
